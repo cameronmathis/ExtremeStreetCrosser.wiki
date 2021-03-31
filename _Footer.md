@@ -1,1 +1,1 @@
-This is used to help document the developer process.
+This is used to help document the development process.
