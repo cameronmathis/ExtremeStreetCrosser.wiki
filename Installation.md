@@ -2,7 +2,7 @@
 1. [Download the latest installer](https://github.com/cameronmathis/ExtremeStreetCrosser/raw/main/ExtremeStreetCrosserInstaller.exe)
 
 2. Launch the installer and give it permission to make changes to your device.
-
+![Image1](https://github.com/cameronmathis/ExtremeStreetCrosser/raw/main/Misc/WikiImages/WindowsInstaller1.png)
 3. Read the welcome screen and click "Next".
 
 4. Read and agree to the license agreement.
