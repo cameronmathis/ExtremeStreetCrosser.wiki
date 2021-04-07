@@ -5,4 +5,8 @@
 
 3. Click "Okay" to begin uninstallation.
 
+![Image1](https://github.com/cameronmathis/ExtremeStreetCrosser/raw/main/Misc/WikiImages/WindowsUninstaller1.PNG)
+
 4. Click "Okay" to confirm the game was successfully removed.
+
+![Image2](https://github.com/cameronmathis/ExtremeStreetCrosser/raw/main/Misc/WikiImages/WindowsUninstaller1.PNG)
